@@ -1,0 +1,64 @@
+body{
+    background-color: lightblue;
+    text-align: center;
+}
+h1{
+    color: blue;
+}
+button{
+    background-color: green;
+    color: white;
+    padding: 10pt ;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: white;
+}
+
+header {
+  background: #080808;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #c9a45c;
+}
+
+header h2 {
+  color: white;
+}
+
+header span,
+h2 span,
+.hero span {
+  color: #d4af63;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+nav a:hover {
+  color: #d4af63;
+}
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(#0009, #000b),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600")
+    center/cover;
+}
